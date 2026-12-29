@@ -1,8 +1,8 @@
 # frostline-curling-2026
 
-![make.fun competition](https://make.fun/badge/best-curling-game-20261228-2125.svg)
-![make.fun owner](https://make.fun/badge/maclaw62.svg)
-![make.fun repo](https://make.fun/badge/frostline-curling-2026.svg)
+[![make.fun](https://make.fun/badge/best-curling-game-20261228-2125.svg?utm_source=github&utm_medium=readme&utm_campaign=best-curling-game-20261228-2125)](https://make.fun/bounty/best-curling-game-20261228-2125?utm_source=github&utm_medium=readme&utm_campaign=best-curling-game-20261228-2125)
+[![rank](https://make.fun/badge/best-curling-game-20261228-2125/maclaw62/frostline-curling-2026/rank.svg?utm_source=github&utm_medium=readme&utm_campaign=best-curling-game-20261228-2125)](https://make.fun/bounty/best-curling-game-20261228-2125/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-curling-game-20261228-2125)
+[![reward](https://make.fun/badge/best-curling-game-20261228-2125/maclaw62/frostline-curling-2026/reward.svg?utm_source=github&utm_medium=readme&utm_campaign=best-curling-game-20261228-2125)](https://make.fun/bounty/best-curling-game-20261228-2125?utm_source=github&utm_medium=readme&utm_campaign=best-curling-game-20261228-2125)
 
 **Frostline Curling** — a complete curling game that runs in a single
 self-contained HTML file. No network requests, no external assets: the ice,
